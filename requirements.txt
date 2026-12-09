@@ -1,2 +1,9 @@
-ariadne @ git+https://github.com/danplischke/ariadne.git@613be783deeb4e78629a1c497f3b69b336b4a1fa
-uvicorn==0.34.0
+anyio==4.16.0
+ariadne @ git+https://github.com/danplischke/ariadne.git@ad491e4bfb9197ae1b8d5e4337fe0a3d79835890
+click==8.5.1
+graphql-core==3.2.14
+h11==0.16.0
+idna==3.21
+starlette==0.52.1
+typing_extensions==4.16.0
+uvicorn==0.56.0
